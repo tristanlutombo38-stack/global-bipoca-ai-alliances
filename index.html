@@ -63,6 +63,18 @@
       }
       return 'en';
     }
+    function translateThroughAppsScript(texts,targetLanguage){
+      return new Promise((resolve,reject)=>{
+        const callbackName='__gbaaTranslation'+Date.now()+Math.floor(Math.random()*10000);
+        const script=document.createElement('script');
+        const cleanup=()=>{delete window[callbackName];script.remove();};
+        window[callbackName]=result=>{cleanup();if(Array.isArray(result))resolve(result);else reject(new Error('Invalid translation response'));};
+        script.onerror=()=>{cleanup();reject(new Error('Translation service unavailable'));};
+        const endpoint='https://script.google.com/macros/s/AKfycbzDQTd_5dI8RpUl9ovF6NqAhQ-wAkOJZfQ43CAivKoQQLbX_6byjjaVrIgmU2m9D11a/exec';
+        script.src=endpoint+'?action=translate&lang='+encodeURIComponent(targetLanguage)+'&callback='+encodeURIComponent(callbackName)+'&texts='+encodeURIComponent(JSON.stringify(texts));
+        document.head.appendChild(script);
+      });
+    }
     function applyPreferredLanguage(targetLanguage){
       if(targetLanguage==='en'){showEnglish();return;}
       document.documentElement.lang=targetLanguage;
@@ -73,17 +85,16 @@
       }
       translationStatus.textContent='Loading translation…';
       const sourceTexts=translatableElements.map(el=>el.dataset.en);
-      google.script.run
-        .withSuccessHandler(translatedTexts=>{
+      translateThroughAppsScript(sourceTexts,targetLanguage)
+        .then(translatedTexts=>{
           translatableElements.forEach((el,index)=>{el.innerHTML=translatedTexts[index]||el.dataset.en});
           translationStatus.textContent='';
         })
-        .withFailureHandler(error=>{
+        .catch(error=>{
           showEnglish();
-          translationStatus.textContent='English';
+          translationStatus.textContent='';
           console.error('Translation failed',error);
-        })
-        .translatePageTexts(sourceTexts,targetLanguage);
+        });
     }
     applyPreferredLanguage(preferredSiteLanguage());
     document.getElementById('year').textContent=new Date().getFullYear();
