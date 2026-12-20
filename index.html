@@ -9,62 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--forest:#0d332b;--green:#1f604d;--lime:#d9f06c;--cream:#f5f4ed;--ink:#14241f;--muted:#68756f;--line:#dce2da;--white:#fff;--serif:Georgia,"Times New Roman",serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.55}a{color:inherit}button{font:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:38px;background:var(--forest);color:#d7e2d7;font-size:12px;letter-spacing:.04em}.topbar .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}.topbar a{text-decoration:none}.nav{background:rgba(245,244,237,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(20,36,31,.09);backdrop-filter:blur(12px)}.navin{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:245px}.brand img{height:48px;width:48px;object-fit:cover;border-radius:50%;border:2px solid white;box-shadow:0 2px 10px #0d332b24}.brand b{display:block;font:800 13px/1.2 Manrope,sans-serif;letter-spacing:.035em;max-wid
-    @media(max-width:900px){.navlinks{gap:14px}.navlinks a{font-size:12px}.navright>.btn{display:none}.hero-grid{gap:30px;min-height:510px}.hero-art{height:360px}.focus-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.network-grid{gap:42px}.contactbox{padding:40px;gap:25px}}
-    @media(max-width:680px){.wrap{width:min(100% - 36px,520px)}.topbar .wrap{justify-content:center}.topbar .top-email{display:none}.navin{height:70px}.brand{min-width:0}.brand img{height:42px;width:42px}.brand b{font-size:11px;max-width:160px}.brand small{font-size:9px}.navlinks{display:none}.navright>.btn{display:none}.hero-grid{grid-template-columns:1fr;padding-top:63px;gap:34px}.hero h1{font-size:48px}.hero-copy{font-size:14px}.hero-art{height:310px;margin-left:5px}.hero-image{inset:0 5px 18px 25px}.round-mark{right:0;top:8px;width:76px;height:76px;font-size:8px}.ticker .wrap{justify-content:flex-start;gap:10px 18px}.ticker strong{width:100%}.section{padding:70px 0}.section-head{display:block;margin-bottom:32px}.section-intro{margin-top:17px}.about-grid,.network-grid{grid-template-columns:1fr;gap:26px}.bigquote{font-size:23px}.principles{grid-template-columns:1fr;gap:0;margin-top:28px}.principle{padding:19px 4px}.principle h3{margin-top:10px}.focus-grid{gap:10px}.focus-card{padding
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
-<style>
-.site-gallery{height:auto;min-width:0;position:relative;align-self:center}
-.site-slides{position:relative;overflow:hidden;border-radius:110px 18px 18px 18px;background:#164536}
-.site-slide{margin:0;position:relative;height:360px}
-.site-slide[hidden]{display:none!important}
-.site-slide img{width:100%;height:100%;display:block;object-fit:cover}
-.site-slide figcaption{position:absolute;bottom:0;left:0;right:0;padding:40px 18px 16px;background:linear-gradient(transparent,#09281ee8);color:white;font-weight:700;font-size:16px}
-.gallery-controls{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px}
-.gallery-controls button{border:1px solid #ffffff55;border-radius:24px;background:transparent;color:white;min-width:40px;min-height:40px;padding:5px 12px;cursor:pointer}
-.gallery-controls button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
-.gallery-controls span{font-size:13px;color:#d4e0d8}
-.focus-photo{display:block;width:100%;height:145px;object-fit:cover;border-radius:10px;margin-bottom:12px}
-@media(max-width:700px){.site-slide{height:250px}.site-slides{border-radius:20px}.focus-photo{height:170px}}
-</style><style>
-  :root{--muted:#52645a;--line:#cbd7cd;--focus:#b3d941}
-  body{font-size:16px;overflow-wrap:break-word}
-  html{scroll-padding-top:96px}
-  a:focus-visible,button:focus-visible{outline:3px solid #79a82d;outline-offset:3px}
-  .navin{gap:18px}.navlinks{gap:20px}.navlinks a{font-size:14px}
-  .brand img{border:0;box-shadow:none;border-radius:14px}
-  .btn{min-height:46px;line-height:1.3;text-align:center}
-  .hero-copy{font-size:17px;line-height:1.7}
-  .site-slides{box-shadow:0 18px 44px #061c1555}
-  .site-slide figcaption{line-height:1.35}
-  .section-intro,.focus-card p,.principle p{font-size:15px;line-height:1.55}
-  .focus-card{min-width:0}.focus-card h3{margin:16px 0 8px}
-  .focus-photo{height:160px}.footer-bottom{font-size:13px}
-  .giving{padding:72px 0 0}.giving-inner{display:grid;grid-template-columns:1.5fr .7fr;gap:40px;align-items:center;background:#e5eee3;border:1px solid #cbdacd;border-radius:20px;padding:38px 44px}
-  .giving h2{font:600 clamp(29px,3.3vw,43px)/1.13 Manrope,Arial,sans-serif;letter-spacing:-.04em;margin:14px 0}
-  .giving p{margin:0;color:#385345;line-height:1.7;max-width:680px}
-  .giving-actions{display:grid;gap:10px;justify-items:start}
-  .btn.outline{border:1px solid var(--green);background:transparent;color:var(--forest)}
-  .giving-phone{font-weight:700;color:var(--forest)}
-  .menu-toggle{display:none;background:transparent;color:var(--forest);border:1px solid var(--line);border-radius:24px;padding:8px 15px;min-height:44px;cursor:pointer;font-weight:700}
-  @media(max-width:1100px) and (min-width:681px){.navlinks{gap:10px}.navlinks a{font-size:12px}.brand{min-width:190px}.navin{gap:10px}}
-  @media(max-width:680px){
-    .navin{height:66px}.navright{gap:6px}.menu-toggle{display:inline-flex;align-items:center}
-    .navlinks.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px 18px 14px;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 8px 14px #0d332b18}
-    .navlinks.open a{padding:12px 8px;font-size:15px}
-    .hero h1{font-size:clamp(36px,10vw,48px)}.hero-copy{font-size:16px}
-    .hero-grid{padding-top:38px;padding-bottom:28px;gap:22px}
-    .site-gallery{margin-left:0}.site-slide{height:240px}
-    .focus-grid{grid-template-columns:1fr}.focus-card{min-height:0}.focus-card p{font-size:15px}
-    .giving{padding-top:48px}.giving-inner{grid-template-columns:1fr;padding:24px;gap:20px}
-    .giving-actions .btn{width:100%}.giving-actions{justify-items:stretch}
-    .contact{padding-top:48px}.footer-links a{padding:5px 0}
-  }
-</style>
-<style>.brand img{width:68px;height:46px;object-fit:contain;border-radius:7px;background:#e2e5e2}.brand{gap:10px}@media(max-width:680px){.brand img{width:55px;height:38px}}</style></head>
+  
+
+<link rel="stylesheet" href="./styles.css"></head>
 <body>
   <div class="topbar"><div class="wrap"><span data-fr="Une alliance mondiale, au service des communautés" data-en="A global alliance in service of communities">Une alliance mondiale, au service des communautés</span><a class="top-email" href="mailto:globalbipocaaiallliances@gmail.com">globalbipocaaiallliances@gmail.com</a></div></div>
   <header class="nav"><div class="wrap navin">
@@ -72,6 +19,7 @@
     <nav id="siteNavigation" class="navlinks" aria-label="Navigation principale"><a href="#dons" data-fr="Dons et bénévolat" data-en="Giving and volunteering">Dons et bénévolat</a><a href="#organisation" data-fr="Notre approche" data-en="Our approach">Notre approche</a><a href="#domaines" data-fr="Nos domaines" data-en="Our focus">Nos domaines</a><a href="#alliance" data-fr="L’alliance" data-en="The alliance">L’alliance</a></nav>
     <div class="navright"><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNavigation" data-fr="Menu" data-en="Menu">Menu</button><span id="translationStatus" aria-live="polite" style="font-size:11px;color:var(--muted)"></span><a class="btn dark" href="#contact" data-fr="Nous contacter ↗" data-en="Get in touch ↗">Get in touch ↗</a></div>
   </div></header>
+
   <main>
     <section class="hero" id="accueil"><div class="wrap hero-grid"><div>
       <div class="eyebrow" data-fr="Ensemble, au-delà des frontières" data-en="Together, across borders">Ensemble, au-delà des frontières</div>
@@ -80,15 +28,19 @@
       <div class="hero-actions"><a class="btn" href="#alliance" data-fr="Rejoindre l’alliance ↗" data-en="Join the alliance ↗">Rejoindre l’alliance ↗</a><a class="textlink" href="#organisation" data-fr="Découvrir notre mission" data-en="Discover our mission">Découvrir notre mission <span>↓</span></a></div>
     </div><div class="hero-art site-gallery" aria-label="Community photo gallery"><div class="site-slides"><figure class="site-slide" hidden><img src="assets/agriculture.jpg" alt="Agriculture and food security" loading="eager"><figcaption data-fr="Agriculture et s&#233;curit&#233; alimentaire" data-en="Agriculture and food security">Agriculture and food security</figcaption></figure><figure class="site-slide" hidden><img src="assets/water.webp" alt="Promoting access to safe drinking water" loading="lazy"><figcaption data-fr="Promouvoir lʼacc&#232;s &#224; lʼeau potable" data-en="Promoting access to safe drinking water">Promoting access to safe drinking water</figcaption></figure><figure class="site-slide" hidden><img src="assets/kakuma.webp" alt="Solidarity with refugees" loading="lazy"><figcaption data-fr="Solidarit&#233; envers les r&#233;fugi&#233;s" data-en="Solidarity with refugees">Solidarity with refugees</figcaption></figure><figure class="site-slide" hidden><img src="assets/ru
     </div></section>
+
     <div class="ticker"><div class="wrap"><strong data-fr="Notre engagement" data-en="Our commitment">Notre engagement</strong><span data-fr="Coopération locale" data-en="Local cooperation">Coopération locale</span><span>✳</span><span data-fr="Paix & résilience" data-en="Peace & resilience">Paix & résilience</span><span>✳</span><span data-fr="Langues vivantes" data-en="Living languages">Langues vivantes</span><span>✳</span><span data-fr="Technologie inclusive" data-en="Inclusive technology">Technologie inclusive</span></div></div>
     <section class="section" id="organisation"><div class="wrap"><div class="section-head"><div><div class="eyebrow" data-fr="Qui nous sommes" data-en="Who we are">Qui nous sommes</div><h2 data-fr="Une alliance qui transforme la coopération en action." data-en="An alliance that turns cooperation into action.">Une alliance qui transforme la coopération en action.</h2></div><p class="section-intro" data-fr="GLOBAL BIPOCA AI ALLIANCES est une organisation internationale qui facilite la collaboration entre organisations engagées auprès de leurs communautés." data-en="GLOBAL BIPOCA AI ALLIANCES is an international organization that helps community-focused organizations work together.">GLOBAL BIPOCA AI ALLIANCES est une organisation internationale qui facilite la collaboration entre organisations engagées auprès de leurs communautés.</p></div>
       <div class="about-grid"><blockquote class="bigquote" data-fr="« Quand les organisations unissent leurs compétences, les communautés peuvent bâtir des solutions qui durent. »" data-en="“When organizations bring their strengths together, communities can build solutions that last.”">« Quand les organisations unissent leurs compétences, les communautés peuvent bâtir des solutions qui durent. »</blockquote><div class="about-copy"><p data-fr="Notre rôle est de rapprocher les organisations de différents pays et secteurs afin qu’elles puissent concevoir des actions communes, partager leurs savoir-faire et renforcer les initiatives locales. Chaque partenaire contribue avec son expérience, dans le respect des priorités définies par les communautés." data-en="Our role is to connect organizations across countries and sectors so they can shape joint initiatives, share knowledge, and strengthen local efforts. Each partner brings its experience while respecting priorities set by communities.">N
       <div class="principles"><article class="principle"><span class="num">01 / LISTEN</span><h3 data-fr="Partir des communautés" data-en="Start with communities">Partir des communautés</h3><p data-fr="Comprendre les besoins locaux et valoriser les personnes qui portent le changement." data-en="Understand local needs and value the people leading change.">Comprendre les besoins locaux et valoriser les personnes qui portent le changement.</p></article><article class="principle"><span class="num">02 / UNITE</span><h3 data-fr="Agir en consortium" data-en="Act together">Agir en consortium</h3><p data-fr="Créer des partenariats ouverts entre organisations, disciplines et territoires." data-en="Build open partnerships across organizations, disciplines, and places.">Créer des partenariats ouverts entre organisations, disciplines et territoires.</p></article><article class="principle"><span class="num">03 / SUSTAIN</span><h3 data-fr="Renforcer l’autonomie" data-en="Build lasting capacity">Renfo
     </div></section>
+
     <section class="section focus" id="domaines"><div class="wrap"><div class="section-head"><div><div class="eyebrow" data-fr="Nos domaines d’action" data-en="Where we work">Nos domaines d’action</div><h2 data-fr="Des priorités liées entre elles." data-en="Connected priorities.">Des priorités liées entre elles.</h2></div><p class="section-intro" data-fr="L’alliance accueille des partenaires de tous les secteurs. Les actions se construisent selon les besoins et les compétences des membres." data-en="The alliance welcomes partners from every sector. Initiatives are shaped around members’ skills and community needs.">L’alliance accueille des partenaires de tous les secteurs. Les actions se construisent selon les besoins et les compétences des membres.</p></div>
       <div class="focus-grid"><article class="focus-card"><img class="focus-photo" src="assets/water.webp" alt="" loading="lazy"><div class="icon">⌂</div><h3 data-fr="Infrastructures sociales" data-en="Social infrastructure">Infrastructures sociales</h3><p data-fr="Contribuer à la restauration des services et espaces essentiels à la vie communautaire." data-en="Help restore services and spaces that are essential to community life.">Contribuer à la restauration des services et espaces essentiels à la vie communautaire.</p></article><article class="focus-card"><img class="focus-photo" src="assets/kakuma.webp" alt="" loading="lazy"><div class="icon">✳</div><h3 data-fr="Paix & cohésion" data-en="Peace & cohesion">Paix & cohésion</h3><p data-fr="Encourager le dialogue, la coopération et la résilience dans les zones touchées par les conflits." data-en="Encourage dialogue, cooperation, and resilience in conflict-affected areas.">Encourager le dialogue, la coopération et la résilience dans les
     </div></section>
+
     <section class="section network" id="alliance"><div class="wrap network-grid"><div><div class="eyebrow" data-fr="Une alliance ouverte" data-en="An open alliance">Une alliance ouverte</div><h2 data-fr="Votre organisation peut contribuer à l’action collective." data-en="Your organization can help advance collective action.">Votre organisation peut contribuer à l’action collective.</h2><p class="network-copy" data-fr="Nous souhaitons bâtir des passerelles entre associations, institutions, acteurs communautaires, experts et partenaires internationaux. Nous sommes ouverts aux échanges avec les organisations des Nations Unies et les acteurs qui partagent ces objectifs." data-en="We want to build bridges among civil society, institutions, community groups, experts, and international partners. We welcome dialogue with United Nations organizations and others who share these aims.">Nous souhaitons bâtir des passerelles entre associations, institutions, acteurs communautaires, experts et part
+
     <section class="giving" id="dons" aria-labelledby="givingTitle">
   <div class="wrap giving-inner">
     <div><div class="eyebrow" data-fr="Solidarité et bénévolat" data-en="Giving and volunteering">Solidarité et bénévolat</div>
@@ -102,88 +54,14 @@
     </div>
   </div>
 </section>
+
 <section class="contact" id="contact"><div class="wrap contactbox"><div><div class="eyebrow" data-fr="Entrons en contact" data-en="Let’s connect">Entrons en contact</div><h2 data-fr="Construisons la suite ensemble." data-en="Let’s build what comes next.">Construisons la suite ensemble.</h2><p data-fr="Pour les partenariats, les questions administratives ou les demandes d’information, écrivez à l’équipe concernée." data-en="For partnerships, administrative matters, or general information, contact the appropriate team.">Pour les partenariats, les questions administratives ou les demandes d’information, écrivez à l’équipe concernée.</p></div><div class="contactways"><a class="contactway" href="mailto:globalbipocaaiallliances@gmail.com"><small data-fr="Direction générale · partenariats" data-en="Executive office · partnerships">Direction générale · partenariats</small><strong>globalbipocaaiallliances@gmail.com</strong></a><a class="contactway" href="mailto:tristanlutombo38@gmail.com"><smal
+
   <section class="section" id="credits"><div class="wrap"><h2 data-fr="Crédits des images" data-en="Image credits">Image credits</h2><ul><li><a href="https://commons.wikimedia.org/wiki/File:Planting_trees.jpg" target="_blank" rel="noopener">Protection de lʼenvironnement</a> · John Englart · <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Humanitarian_Aid_in_Congo_november_2008.jpeg" target="_blank" rel="noopener">Agir pour lʼaide humanitaire</a> · Julien Harneis · <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Zambian_kids_learning_how_to_use_computers.jpg" target="_blank" rel="noopener">Former la jeunesse</a> · Peace Corps · <a href="" target="_blank" rel="noopener">Public domain</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Humanitarian_aid_OCP
+</main>
   <footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><b>GLOBAL BIPOCA AI ALLIANCES</b><p data-fr="Rassembler les organisations pour des communautés plus fortes, plus paisibles et résilientes." data-en="Bringing organizations together for stronger, more peaceful, resilient communities.">Rassembler les organisations pour des communautés plus fortes, plus paisibles et résilientes.</p></div><div class="footer-links"><a href="#dons" data-fr="Dons et bénévolat" data-en="Giving and volunteering">Dons et bénévolat</a><a href="#credits" data-fr="Crédits des images" data-en="Image credits">Image credits</a><a href="#organisation" data-fr="Notre approche" data-en="Our approach">Notre approche</a><a href="#domaines" data-fr="Nos domaines" data-en="Our focus">Nos domaines</a><a href="#alliance" data-fr="L’alliance" data-en="The alliance">L’alliance</a><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></div></div><div class="footer-bottom"><spa
-  <script>
-    const translationStatus=document.getElementById('translationStatus');
-    const translatableElements=Array.from(document.querySelectorAll('[data-en]'));
-    function showEnglish(){
-      translatableElements.forEach(el=>{el.innerHTML=el.dataset.en});
-      document.documentElement.lang='en';
-      document.documentElement.dir='ltr';
-    }
-    function preferredSiteLanguage(){
-      const available={ar:'ar','zh':'zh-CN','zh-cn':'zh-CN','zh-tw':'zh-CN',fr:'fr',ru:'ru',es:'es',sw:'sw',en:'en'};
-      const preferences=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'];
-      for(const preference of preferences){
-        const normalized=preference.toLowerCase();
-        const base=normalized.split('-')[0];
-        if(available[normalized])return available[normalized];
-        if(available[base])return available[base];
-      }
-      return 'en';
-    }
-    function translateThroughAppsScript(texts,targetLanguage){
-      return new Promise((resolve,reject)=>{
-        const callbackName='__gbaaTranslation'+Date.now()+Math.floor(Math.random()*10000);
-        const script=document.createElement('script');
-        const cleanup=()=>{delete window[callbackName];script.remove();};
-        window[callbackName]=result=>{cleanup();if(Array.isArray(result))resolve(result);else reject(new Error('Invalid translation response'));};
-        script.onerror=()=>{cleanup();reject(new Error('Translation service unavailable'));};
-        const endpoint='https://script.google.com/macros/s/AKfycbzDQTd_5dI8RpUl9ovF6NqAhQ-wAkOJZfQ43CAivKoQQLbX_6byjjaVrIgmU2m9D11a/exec';
-        script.src=endpoint+'?action=translate&lang='+encodeURIComponent(targetLanguage)+'&callback='+encodeURIComponent(callbackName)+'&texts='+encodeURIComponent(JSON.stringify(texts));
-        document.head.appendChild(script);
-      });
-    }
-    function applyPreferredLanguage(targetLanguage){
-      if(targetLanguage==='en'){showEnglish();return;}
-      document.documentElement.lang=targetLanguage;
-      document.documentElement.dir=targetLanguage==='ar'?'rtl':'ltr';
-      if(targetLanguage==='fr'){
-        translatableElements.forEach(el=>{el.innerHTML=el.dataset.fr||el.dataset.en});
-        return;
-      }
-      translationStatus.textContent='Loading translation…';
-      const sourceTexts=translatableElements.map(el=>el.dataset.en);
-      translateThroughAppsScript(sourceTexts,targetLanguage)
-        .then(translatedTexts=>{
-          translatableElements.forEach((el,index)=>{el.innerHTML=translatedTexts[index]||el.dataset.en});
-          translationStatus.textContent='';
-        })
-        .catch(error=>{
-          showEnglish();
-          translationStatus.textContent='';
-          console.error('Translation failed',error);
-        });
-    }
-    applyPreferredLanguage(preferredSiteLanguage());
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
-<script>
-(function(){
-  const slides=Array.from(document.querySelectorAll('.site-slide'));
-  const count=document.getElementById('galleryCount'), pause=document.getElementById('galleryPause');
-  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-  let current=0, playing=!reduced.matches, timer;
-  function display(index){current=(index+slides.length)%slides.length;slides.forEach((s,i)=>s.hidden=i!==current);count.textContent=(current+1)+' / '+slides.length;}
-  function restart(){clearInterval(timer);if(playing&&!document.hidden)timer=setInterval(()=>display(current+1),8000);pause.dataset.en=playing?'Pause':'Play';pause.dataset.fr=playing?'Pause':'Lecture';pause.textContent=document.documentElement.lang.startsWith('fr')?pause.dataset.fr:pause.dataset.en;}
-  document.getElementById('galleryPrev').addEventListener('click',()=>{display(current-1);restart();});
-  document.getElementById('galleryNext').addEventListener('click',()=>{display(current+1);restart();});
-  pause.addEventListener('click',()=>{playing=!playing;restart();});
-  document.addEventListener('visibilitychange',restart);
-  display(0);restart();
-})();
-</script><script>
-(function(){
-  const toggle=document.querySelector('.menu-toggle'), nav=document.getElementById('siteNavigation');
-  if(!toggle||!nav)return;
-  function close(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
-  toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
-  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',close));
-  document.addEventListener('keydown',event=>{if(event.key==='Escape')close();});
-  window.matchMedia('(min-width:681px)').addEventListener('change',event=>{if(event.matches)close();});
-})();
-</script>
-</body>
+
+  
+
+<script src="./site.js" defer></script></body>
 </html>
